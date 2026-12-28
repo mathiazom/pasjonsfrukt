@@ -15,7 +15,7 @@ pasjonsfrukt = "pasjonsfrukt.cli:cli"
 
 [tool.poetry.dependencies]
 python = "^3.11"
-fastapi = "0.168.3"
+fastapi = "0.168.5"
 rfeed = "^1.1.1"
 podme-api = {git = "https://github.com/bendikrb/podme_api", rev = "90ea081a9eaa288c8a54afbb5a76c416b3de6285"}
 uvicorn = "0.58.0"
